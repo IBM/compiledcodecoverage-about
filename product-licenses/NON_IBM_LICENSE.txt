@@ -1,6 +1,6 @@
 TERMS AND CONDITIONS FOR SEPARATELY LICENSED CODE
 
-IBM Compiled Code Coverage 1.0.9
+IBM Compiled Code Coverage 1.0.11
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -21,6 +21,8 @@ shipped with, the Program as Licensee installed it.
 The following are Separately Licensed Code:
 
 
+===========================================================================
+NON-IBM LICENSE INFORMATION for IBM Compiled Code Coverage 1.0.11
 ======================================================================
 SIL Open Font 1.1 License
 ======================================================================
@@ -148,10 +150,10 @@ END OF SIL OPEN FONT LICENSE Version 1.1 NOTICES AND INFORMATION
 
 
 ======================================================================
-END OF NON-IBM LICENSE INFORMATION for IBM Compiled Code Coverage 1.0.9
-======================================================================
+END OF NON-IBM LICENSE INFORMATION for IBM Compiled Code Coverage 1.0.11
+===========================================================================
 
 
-L/N: L-UGCN-KJYGTT
-D/N: L-UGCN-KJYGTT
-P/N: L-UGCN-KJYGTT
+L/N: L-LUUF-3TNUUP
+D/N: L-LUUF-3TNUUP
+P/N: L-LUUF-3TNUUP

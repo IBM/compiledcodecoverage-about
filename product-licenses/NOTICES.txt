@@ -1,6 +1,6 @@
 NOTICES AND INFORMATION
 
-IBM Compiled Code Coverage 1.0.9
+IBM Compiled Code Coverage 1.0.11
 
 The IBM license agreement and any applicable information on the web
 download page for IBM products refers Licensee to this file for details
@@ -24,6 +24,10 @@ and all liability for errors and omissions or for any damages accruing
 from the use of this NOTICES file or its contents, including without
 limitation URLs or references to any third party websites.
 
+
+===========================================================================
+NOTICES AND INFORMATION for IBM Compiled Code Coverage 1.0.11
+
 SUMMARY
 
 This Program's notices file includes the following licenses and/or notices
@@ -35,7 +39,6 @@ in respect of the identified components:
 - ISC License
 - MIT License
 - Unlicense license
-
 
 ======================================================================
 Apache Software License 2.0
@@ -270,11 +273,7 @@ Apache Software License 2.0:
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
-=====================================================================
-END OF Apache Software License 2.0 NOTICES AND INFORMATION
-=====================================================================
-
+   
 
 ======================================================================
 BSD-3-CLAUSE License
@@ -338,10 +337,6 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS 
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-=====================================================================
-END OF BSD-3-CLAUSE LICENSE NOTICES AND INFORMATION
-=====================================================================
-
 
 ======================================================================
 ZERO-Clause BSD License
@@ -365,10 +360,6 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
 LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
-
-=====================================================================
-END OF BSD 0-CLAUSE LICENSE NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -457,10 +448,6 @@ ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
 WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-
-=====================================================================
-END OF ISC LICENSE NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -622,6 +609,8 @@ MIT License:
   Copyright (c) 2016 Alex Indigo
 - axios
   Copyright (c) 2014-present Matt Zabriskie & Collaborators
+- bundle-name
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - call-bind-apply-helpers
   Copyright (c) 2024 Jordan Harband
 - chokidar
@@ -654,8 +643,12 @@ MIT License:
 - debug
   Copyright (c) 2014-2017 TJ Holowaychuk <tj@vision-media.ca>
   Copyright (c) 2018-2021 Josh Junon
+- default-browser
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+- default-browser-id
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - define-lazy-prop
-  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - delayed-stream
   Copyright (c) 2011 Debuggable Limited <felix@debuggable.com>
 - downshift
@@ -697,7 +690,7 @@ MIT License:
 - https-proxy-agent
   Copyright (c) 2013 Nathan Rajlich <nathan@tootallnate.net>
 - i18next
-  Copyright (c) 2025 i18next
+  Copyright (c) 2011-present i18next
 - iconv-lite
   Copyright (c) 2011 Alexander Shtuchkin
 - immer
@@ -714,8 +707,12 @@ MIT License:
   Copyright (c) 2014-2016, Jon Schlinkert
 - is-glob
   Copyright (c) 2014-2017, Jon Schlinkert.
+- is-in-ssh
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+- is-inside-container
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - is-wsl
-  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - js-tokens
   Copyright (c) 2014, 2015, 2016, 2017, 2018 Simon Lydell
 - lodash-es
@@ -740,6 +737,8 @@ MIT License:
   Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - picomatch
   Copyright (c) 2017-present, Jon Schlinkert
+- powershell-utils
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - prop-types
   Copyright (c) 2013-present, Facebook, Inc.
 - proxy-from-env
@@ -771,10 +770,10 @@ MIT License:
   Copyright (c) 2015-present Dan Abramov
 - redux-thunk
   Copyright (c) 2015-present Dan Abramov
-- regenerator-runtime
-  Copyright (c) 2014-present, Facebook, Inc.
 - reselect
   Copyright (c) 2015-2018 Reselect Contributors
+- run-applescript
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 - safer-buffer
   Copyright (c) 2018 Nikita Skovoroda <chalkerx@gmail.com>
 - sass
@@ -791,6 +790,8 @@ MIT License:
   Copyright (c) 2017 sudodoki <smd.deluzion@gmail.com>
 - use-sync-external-store
   Copyright (c) Meta Platforms, Inc. and affiliates
+- wsl-utils
+  Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 
 ----------------------------------------------------------------------
 
@@ -811,10 +812,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-=====================================================================
-END OF MIT LICENSE NOTICES AND INFORMATION
-=====================================================================
 
 
 ======================================================================
@@ -859,10 +856,10 @@ END OF Unlicense LICENSE NOTICES AND INFORMATION
 
 
 ======================================================================
-END OF NOTICES AND INFORMATION for IBM Compiled Code Coverage 1.0.9
-======================================================================
+END OF NOTICES AND INFORMATION for IBM Compiled Code Coverage 1.0.11
+===========================================================================
 
 
-L/N: L-UGCN-KJYGTT
-D/N: L-UGCN-KJYGTT
-P/N: L-UGCN-KJYGTT
+L/N: L-LUUF-3TNUUP
+D/N: L-LUUF-3TNUUP
+P/N: L-LUUF-3TNUUP

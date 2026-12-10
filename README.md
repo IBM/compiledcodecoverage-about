@@ -20,13 +20,14 @@ Simplify your installation experience by using newly bundled extension packs tha
 - [Prerequisites and Corequisites](#prerequisites-and-corequisites)
 - [Running Code Coverage Service and Collecting Code Coverage on z/OS](#running-code-coverage-service-and-collecting-code-coverage-on-zos)
 - [Viewing Results](#viewing-results)
+- [Importing Results](#importing-results)
 
 ## Prerequisites and Corequisites
 
 Review the [IBM Compiled Code Coverage Agreement](https://github.com/IBM/compiledcodecoverage-about/raw/main/product-licenses/LICENSE.txt), terms and conditions for [separately licensed code](https://github.com/IBM/compiledcodecoverage-about/raw/main/product-licenses/NON_IBM_LICENSE.txt), and [Third Party Notices](https://github.com/IBM/compiledcodecoverage-about/raw/main/product-licenses/NOTICES.txt) before downloading.
 
 - Client
-  - **Prerequisite** [Visual Studio Code](https://code.visualstudio.com/download) version 1.48.2 or later
+  - **Prerequisite** [Visual Studio Code](https://code.visualstudio.com/download) version 1.102.3 or later
   - IBM Z
     - **Corequisite** [IBM Z Open Debug](https://marketplace.visualstudio.com/items?itemName=IBM.zopendebug): for [automatic code coverage service configuration, and result opening](https://www.ibm.com/docs/en/developer-for-zos/latest?topic=code-debugging-applications).
 - Host

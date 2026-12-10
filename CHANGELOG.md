@@ -2,6 +2,14 @@
 
 All notable changes to the "IBM Compiled Code Coverage" extension will be documented in this file.
 
+## 1.0.11
+
+- Code coverage result Analyzed Date will now show timestamp in the Result Details view.
+
+### Fixes
+
+- Security fixes.
+
 ## 1.0.9
 
 - User can now sort code coverage results in the Coverage Results View by name, date, or coverage using the sort menu.
@@ -11,6 +19,8 @@ All notable changes to the "IBM Compiled Code Coverage" extension will be docume
 - Double-clicking a result in the Coverage Results View now opens the report.
 
 ## 1.0.8
+
+### Fixes
 
 - Defect and security fixes.
 
